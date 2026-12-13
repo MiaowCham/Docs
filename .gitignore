@@ -4,3 +4,6 @@ docs/.vitepress/dist/
 
 # Node.js 依赖包
 node_modules/
+
+# 本地临时笔记
+TODO.local.md

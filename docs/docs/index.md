@@ -13,6 +13,7 @@
 
 - 文档链接：[Lyrics Next 格式规范第一版](./lyric/Lyrics_Next)
 - 文档链接：[Lyrics Next 格式规范第二版](./lyric/Lyrics_Next_v2)
+- 文档链接：[Lyrics Next 格式规范第三版公开意见稿](./Lyrics_Next/v3.0.md)
 
 ## Lyricify Syllable Next 格式规范
 

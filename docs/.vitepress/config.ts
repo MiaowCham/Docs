@@ -233,8 +233,10 @@ export default defineConfig({
                 { text: '第一次修正（2.1）', link: '/docs/Lyrics_Next/v2.1' },
                 { text: '第二次修正（2.2）', link: '/docs/Lyrics_Next/v2.2' },
                 { text: '第三次修正（2.3）', link: '/docs/Lyrics_Next/v2.3' },
+                { text: '第四次修订（2.4）', link: '/docs/Lyrics_Next/v2.4' },
               ],
             },
+            { text: '第三版公开意见稿（3.0）', link: '/docs/Lyrics_Next/v3.0' },
           ]
         },
         {
